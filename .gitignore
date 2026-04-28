@@ -1,0 +1,30 @@
+# IntelliJ project files
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Sensitive data
+google-services.json
+.env
+local.properties
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Android Studio auto-generated
+.cxx/
+*.apk
+*.aar
+*.jks

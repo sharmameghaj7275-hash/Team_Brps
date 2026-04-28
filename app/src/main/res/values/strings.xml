@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Medlink</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">User Profile</string>
+    <string name="nav_header_subtitle">user@medlink.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Navigation Tab Labels -->
+    <string name="menu_individual">Personal</string>
+    <string name="menu_emergency">Responders</string>
+    <string name="menu_marketplace">Marketplace</string>
+    <string name="menu_profile">Profile</string>
+    
+    <!-- Legacy Menu Mappings (Internal Build Fixes) -->
+    <string name="menu_enterprise">Enterprise</string>
+    <string name="menu_business">Business</string>
+    <string name="menu_future">Future</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_transform">Transform</string>
+    <string name="menu_reflow">Reflow</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+    <!-- Screen Titles -->
+    <string name="title_individual">Medlink Personal</string>
+    <string name="title_emergency">Responders Network</string>
+    <string name="title_marketplace">Medlink Marketplace</string>
+    <string name="title_profile">Medical Profile</string>
+    
+    <!-- Legacy Title Mappings (Internal Build Fixes) -->
+    <string name="title_enterprise">Enterprise Solutions</string>
+    <string name="title_business">Business Network</string>
+    <string name="title_future">Future Roadmap</string>
+    <string name="title_settings">Settings &amp; Profile</string>
+
+    <!-- UI Component Strings -->
+    <string name="desc_individual">Active health monitoring and rapid accident reporting.</string>
+    <string name="btn_report_accident">Report Accident</string>
+    <string name="btn_upload_medical">Upload Records</string>
+    <string name="fab_content_description">Emergency Action</string>
+    
+    <!-- Enterprise/Business Legacy Strings -->
+    <string name="desc_enterprise">Enterprise RFID and CCTV management.</string>
+    <string name="btn_scan_rfid">Scan RFID Chip</string>
+    <string name="desc_business">B2B Medical Supply Network.</string>
+    <string name="btn_view_marketplace">Open Marketplace</string>
+
+    <!-- Google Auth -->
+    <string name="default_web_client_id">388545677690-dqnr34u2b2oefgleul6ns3gjcahmg7fg.apps.googleusercontent.com</string>
+</resources>

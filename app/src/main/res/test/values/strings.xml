@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">User Profile</string>
+    <string name="nav_header_subtitle">user@ecosystem.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_individual">Individual</string>
+    <string name="menu_enterprise">Enterprise</string>
+    <string name="menu_business">Business</string>
+    <string name="menu_future">Future</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="title_individual">Emergency &amp; Health</string>
+    <string name="title_enterprise">Enterprise RFID</string>
+    <string name="title_business">Medical Marketplace</string>
+    <string name="title_future">Future Roadmap</string>
+    <string name="title_settings">Settings &amp; Profile</string>
+
+    <string name="fab_content_description">Emergency Report</string>
+
+    <!-- Individual Section -->
+    <string name="desc_individual">Report accidents, manage medical records, and alert emergency services instantly.</string>
+    <string name="btn_report_accident">Report Accident</string>
+    <string name="btn_upload_medical">Upload Medical Data</string>
+
+    <!-- Enterprise Section -->
+    <string name="desc_enterprise">High-speed RFID scanning for patient identification and real-time medical updates.</string>
+    <string name="btn_scan_rfid">Scan RFID Chip</string>
+
+    <!-- Business Section -->
+    <string name="desc_business">Browse medical goods, pharmacy supplies, and healthcare services near you.</string>
+    <string name="btn_view_marketplace">Open Marketplace</string>
+
+    <!-- Future Section -->
+    <string name="desc_future">Upcoming features: Organ donation registry, AI-driven diagnostics, and Integrated Insurance.</string>
+
+</resources>

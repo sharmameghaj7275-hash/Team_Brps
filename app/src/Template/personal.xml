@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+tag"><ScrollView
+  attr">xmlns:android="..."
+  attr">android:layout_width="match_parent"
+  attr">android:layout_height="match_parent"
+  attr">android:background="#F0F4FF">
+
+  tag"><LinearLayout
+    attr">android:orientation="vertical"
+    attr">android:layout_width="match_parent"
+    attr">android:layout_height="wrap_content">
+
+    <!-- Top App Bar -->
+    tag"><LinearLayout
+      attr">android:id="@+id/topBar"
+      attr">android:background="#1A2744"
+      attr">android:padding="16dp"
+      attr">android:orientation="horizontal"
+      attr">android:gravity="center_vertical">
+
+      tag"><TextView
+        attr">android:text="CrisisLink"
+        attr">android:textColor="#FFFFFF"
+        attr">android:textSize="16sp"
+        attr">android:textStyle="bold"
+        attr">android:layout_weight="1" />
+
+      tag"><TextView
+        attr">android:id="@+id/tvAvatar"
+        attr">android:text="RS"
+        attr">android:textColor="#FFFFFF"
+        attr">android:background="@drawable/circle_bg"
+        attr">android:layout_width="32dp"
+        attr">android:layout_height="32dp"
+        attr">android:gravity="center" />
+    tag"></LinearLayout>
+
+    <!-- User Info Card -->
+    tag"><androidx.cardview.widget.CardView
+      attr">android:layout_margin="12dp"
+      attr">app:cardCornerRadius="12dp"
+      attr">app:cardElevation="0dp">
+
+      tag"><LinearLayout
+        attr">android:orientation="vertical"
+        attr">android:padding="14dp">
+
+        tag"><TextView
+          attr">android:id="@+id/tvName"
+          attr">android:text="Rahul Sharma"
+          attr">android:textSize="14sp"
+          attr">android:textStyle="bold"
+          attr">android:textColor="#1A2744" />
+
+        <!-- Blood group chip -->
+        tag"><TextView
+          attr">android:text="Blood: B+"
+          attr">android:textSize="10sp"
+          attr">android:background="@drawable/chip_bg"
+          attr">android:textColor="#1E40AF" />
+      tag"></LinearLayout>
+    tag"></androidx.cardview.widget.CardView>
+
+    <!-- SOS Button -->
+    tag"><androidx.cardview.widget.CardView
+      attr">android:layout_margin="12dp"
+      attr">app:cardBackgroundColor="#FFF0F0"
+      attr">app:cardCornerRadius="12dp">
+
+      tag"><LinearLayout
+        attr">android:orientation="vertical"
+        attr">android:gravity="center"
+        attr">android:padding="20dp">
+
+        tag"><Button
+          attr">android:id="@+id/btnSOS"
+          attr">android:text="SOS"
+          attr">android:backgroundTint="#E74C3C"
+          attr">android:textColor="#FFFFFF"
+          attr">android:layout_width="76dp"
+          attr">android:layout_height="76dp" />
+
+        tag"><TextView
+          attr">android:text="Report Emergency"
+          attr">android:textSize="16sp"
+          attr">android:textColor="#991B1B"
+          attr">android:textStyle="bold"
+          attr">android:layout_marginTop="12dp" />
+      tag"></LinearLayout>
+    tag"></androidx.cardview.widget.CardView>
+
+    <!-- Quick Actions 2x2 Grid -->
+    tag"><GridLayout
+      attr">android:columnCount="2"
+      attr">android:layout_margin="12dp">
+
+      <!-- Driving Mode Card -->
+      tag"><androidx.cardview.widget.CardView
+        attr">android:id="@+id/cardDriving"
+        attr">android:layout_columnWeight="1">
+        tag"><LinearLayout attr">android:padding="12dp"
+          attr">android:orientation="vertical">
+          tag"><TextView attr">android:text="Driving mode"
+            attr">android:textStyle="bold" />
+          tag"><TextView attr">android:text="Auto-detect crash"
+            attr">android:textColor="#6B7280" />
+        tag"></LinearLayout>
+      tag"></androidx.cardview.widget.CardView>
+
+      <!-- Health Profile Card -->
+      tag"><androidx.cardview.widget.CardView
+        attr">android:id="@+id/cardHealth"
+        attr">android:layout_columnWeight="1">
+        tag"><LinearLayout attr">android:padding="12dp"
+          attr">android:orientation="vertical">
+          tag"><TextView attr">android:text="My health profile"
+            attr">android:textStyle="bold" />
+          tag"><TextView attr">android:text="Records &amp; history"
+            attr">android:textColor="#6B7280" />
+        tag"></LinearLayout>
+      tag"></androidx.cardview.widget.CardView>
+
+    tag"></GridLayout>
+  tag"></LinearLayout>
+tag"></ScrollView>

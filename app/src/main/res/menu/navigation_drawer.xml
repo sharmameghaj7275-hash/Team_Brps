@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_individual"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Individual" />
+        <item
+            android:id="@+id/nav_enterprise"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Enterprise" />
+        <item
+            android:id="@+id/nav_business"
+            android:icon="@android:drawable/ic_menu_share"
+            android:title="Business" />
+        <item
+            android:id="@+id/nav_future"
+            android:icon="@android:drawable/ic_menu_today"
+            android:title="Future" />
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Settings" />
+    </group>
+</menu>
